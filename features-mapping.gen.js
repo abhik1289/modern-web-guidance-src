@@ -785,7 +785,8 @@ window.__featuresMapping = {
   ],
   "scroll-target-on-load": [
     "scroll-initial-target",
-    "scroll-into-view"
+    "scroll-into-view",
+    "focusgroup"
   ],
   "scrollytelling": [
     "scroll-driven-animations"
