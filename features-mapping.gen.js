@@ -988,11 +988,21 @@ window.__featuresMapping = {
     "scroll-target-group"
   ],
   "skeleton": [
-    "masks",
-    "text-decoration",
-    "gradients",
+    "border-shape",
+    "color-mix",
     "prefers-reduced-motion",
-    "registered-custom-properties"
+    "inert",
+    "cap",
+    "function",
+    "lh",
+    "line-clamp",
+    "user-select",
+    "forced-colors",
+    "aspect-ratio",
+    "object-position",
+    "has",
+    "where",
+    "shape-function"
   ],
   "spinner": [
     "prefers-reduced-motion",
@@ -1119,7 +1129,7 @@ window.__featuresMapping = {
     "text-decoration",
     "text-decoration-skip-ink",
     "text-decoration-skip-ink-all",
-    "tmp-text-decoration-inset",
+    "text-decoration-inset",
     "text-decoration-skip-spaces",
     "background-clip-border-area",
     "border-shape",
